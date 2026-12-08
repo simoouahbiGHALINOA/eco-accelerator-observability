@@ -1,5 +1,7 @@
-# Samson Goddy
+# ECO-SYS Accelerator Observability
 
-![ Samson Goddy ](https://github.com/samswag.png?size=200)
+**Domain:** Compute and acceleration
 
-GitHub profile: https://github.com/samswag
+**Project concept:** Explore workload placement, performance telemetry, capacity planning, and CPU/GPU resource orchestration.
+
+**Status:** Concept repository for the ECO-SYS ecosystem. This repository does not yet claim a production implementation.
