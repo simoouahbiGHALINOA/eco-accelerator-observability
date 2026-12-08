@@ -1,10 +1,10 @@
 # ECO-SYS Accelerator Observability
 
-> A local starter for Accelerator Observability in the compute simulation area of ECO-SYS.
+> A local starter for Accelerator Observability in compute and acceleration.
 
 ## What this repository is for
 
-Accelerator Observability is the ECO-SYS component for models resource-aware CPU/GPU job placement without requiring accelerator hardware. Use it as a runnable starting point for exploring that problem area, adding domain rules, and validating changes locally.
+This repository is the ECO-SYS starting point for **Accelerator Observability**. Its focus is simulating resource-aware CPU/GPU job placement without requiring accelerator hardware. Use it to explore the problem area, add domain rules, and validate changes locally.
 
 ## What it can do today
 
