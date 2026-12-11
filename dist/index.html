@@ -1,27 +1,23 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark" data-client="ghalinoa">
   <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="A runnable ECO-SYS project starter for ECO-SYS Accelerator Observability.">
-    <title>ECO-SYS Accelerator Observability | ECO-SYS</title>
-    <link rel="stylesheet" href="/styles.css">
-    <script type="module" src="/app.js"></script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#050608" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="ECO" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <meta name="description" content="The personal ECO ecosystem starter by simoouahbiGHALINOA." />
+    <title>ECO | Simoouahbi</title>
+    <script type="module" crossorigin src="/assets/react-CnL9PPKc.js"></script>
+    <script type="module" crossorigin src="/assets/main-C6169N5j.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/main-rDNFtt0u.css">
   </head>
   <body>
-    <main class="shell">
-      <header class="topbar"><span class="brand">ECO-SYS / STARTER</span><span class="status"><i></i> Local demo</span></header>
-      <section class="hero">
-        <p class="eyebrow">compute simulation</p>
-        <h1>ECO-SYS Accelerator Observability</h1>
-        <p class="summary">A deterministic CPU/GPU scheduling simulation. It does not access or benchmark physical accelerators.</p>
-        <button id="run-demo" type="button">Run local demo</button>
-      </section>
-      <section class="panel" aria-labelledby="result-title">
-        <div class="panel-head"><h2 id="result-title">Demo output</h2><span id="health">Checking service...</span></div>
-        <pre id="result" aria-live="polite">Choose “Run local demo” to inspect deterministic sample output.</pre>
-      </section>
-      <footer>Node.js 22 · No external services or credentials required</footer>
-    </main>
+    <div id="root"></div>
   </body>
 </html>
