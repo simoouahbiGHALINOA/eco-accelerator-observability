@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-accelerator-observability",
+  "iv": "e6m_z36VZLI3IAMi",
+  "authTag": "zY-OUGT2FYEmz47wFxsNxA",
+  "ciphertext": "enwcbGMzj2Zd_mKPEUSGdbzAI7OW9tYxmvpYS7kcJL9H-xcnC17c-1f8f6xu3sM6FReDYWV5YyjObt9QQuA5_b9xXVoyVWYq2PhCpSqGiXMWLmqX8UHQqng4hhJ48I0zevGAmknxLwE-1W1KHbflpPzpkIvyjhjK99Q5402It1lnk0CUFfsws_6unKkEFYtjWjr6-pAYIGZIurLv27ekJGTtlokbFzLTHpJDPaiic0qB6h70MI-MSESoNt_TXC0oI5COVegejC9QM0CgcpiV2pOg4eg7TpD4nsOsdPyLRi4T94cosDXH2IUkGP1NVf-FErayLLe5SrSXVbU6Tk_znNKcpXMbJdM4BURlO7vPivVMRl0MFtQ0sAhDy8N03O55ED7foUA6t1K7P8GmdtcV97rg1h3cjBVmflzHDjmS4XvQWBBAQ9JjLmMm7N5ENvwE_ydis8mpP-Y7jVKZtqWYLhYKBA4oNHU_eoCfhzh6Hy20Gg4NJDC_j0U2_UzFB8t0-ykXKBC3-uKZiWCgpzIxaYHVPguwbQkx8JkgzG9Mq_bDnH-yiiNL0ifir1wrW4p4AnAeK-EU7D_Mu-QOmiYzFLI-bbCTYYn1a-Sr18zw23eDbX-nXlwmB8Vr1QFvUxlSmKr05uxG4U79DIxkJRF_6v6ssx3s-Fkd2rKd2P4kdHSvePjCBqSlIpt6jiNRNEe4OREtHvVaK-gyqeCGI5SXi52_AiaCv4-Fc9j4zzLqspYPZzw-i_cpNV6WLV7LXRtwhuk6owdAvRl3pEMgkQ",
+  "encryptedAt": "2026-12-11T04:49:17.469Z"
+}
