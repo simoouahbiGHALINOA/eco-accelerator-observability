@@ -70,16 +70,14 @@ preference cookie is host-only with `Path=/`, so it can apply on both URLs.
 Authentication cookies remain on the API host. See the
 [cookie and browser storage policy](./COOKIE_POLICY.md) for names and safe scope.
 
-Static files are stored in `public/` and are served from the site root. For example, `public/assets/readme-3d-banner.png` is available at `/assets/readme-3d-banner.png`. GitHub profile links open the profile; visitors must click **Follow** on GitHub themselves while signed in. The dedicated Follow buttons also update an aggregate click counter; it does not detect or claim that a visitor followed.
+Static files are stored in `public/` and are served from the site root. For example, `public/assets/readme-3d-banner.png` is available at `/assets/readme-3d-banner.png`. GitHub profile links open external profiles; the site does not initiate account actions or track those actions.
 
 ## Installable app and offline use
 
 On supported browsers, choose **Install this app** in Settings or use the
 browser's **Add to Home Screen** option. After the first online visit, the
 service worker caches the app shell and static assets; previously opened pages
-can then load offline. Music selected in the player is stored privately in
-that site's IndexedDB on the current device. Browsers with the File System
-Access API use its audio picker; other browsers keep the standard file picker.
+can then load offline.
 Push notifications need a backend and are not enabled yet.
 
 ## API and database
@@ -191,14 +189,14 @@ The starter kit keeps one runnable example per language in a separate folder. Ea
 <!-- language-metrics:start -->
 | Language | Equal starter share | Measured source share | Files | File types | Starter |
 |----------|---------------------|-----------------------|-------|------------|---------|
-| 🦀 Rust | 12.5% | 0.8% | 1 | `.rs` | [Open](./starters/rust/README.md) |
-| 🐹 Go | 12.5% | 0.7% | 2 | `.go` | [Open](./starters/go/README.md) |
-| 🐍 Python | 12.5% | 1.6% | 4 | `.py` | [Open](./starters/python/README.md) |
-| 🔷 TypeScript | 12.5% | 53.1% | 28 | `.ts, .tsx` | [Open](./starters/typescript/README.md) |
-| ⚡ JavaScript | 12.5% | 18.1% | 8 | `.js, .mjs, .cjs` | [Open](./starters/javascript/README.md) |
-| 🗃️ SQL | 12.5% | 0.6% | 5 | `.sql` | [Open](./starters/sql/README.md) |
-| 🎨 CSS | 12.5% | 24.6% | 7 | `.css` | [Open](./starters/css/README.md) |
-| 🌐 HTML | 12.5% | 0.5% | 2 | `.html, .htm` | [Open](./starters/html/README.md) |
+| 🦀 Rust | 12.5% | 1.2% | 1 | `.rs` | [Open](./starters/rust/README.md) |
+| 🐹 Go | 12.5% | 1.1% | 2 | `.go` | [Open](./starters/go/README.md) |
+| 🐍 Python | 12.5% | 2.6% | 4 | `.py` | [Open](./starters/python/README.md) |
+| 🔷 TypeScript | 12.5% | 35.1% | 19 | `.ts, .tsx` | [Open](./starters/typescript/README.md) |
+| ⚡ JavaScript | 12.5% | 29.3% | 8 | `.js, .mjs, .cjs` | [Open](./starters/javascript/README.md) |
+| 🗃️ SQL | 12.5% | 0.9% | 5 | `.sql` | [Open](./starters/sql/README.md) |
+| 🎨 CSS | 12.5% | 28.9% | 6 | `.css` | [Open](./starters/css/README.md) |
+| 🌐 HTML | 12.5% | 0.9% | 2 | `.html, .htm` | [Open](./starters/html/README.md) |
 <!-- language-metrics:end -->
 
 Language metrics are generated with `npm run generate:language-metrics` before development and production builds. See the live cards on the [home page](https://simoouahbiGHALINOA.github.io/#languages). All first-party starter code uses the repository's MIT license; the SPDX headers and root [LICENSE](./LICENSE) are the source of truth.
@@ -333,19 +331,6 @@ adding badge images here does not claim or fabricate an achievement.
 - [ ] Database encryption at rest
 - [ ] Audit logging dashboard
 - [ ] Bug bounty program
-
----
-
-## 📊 Metrics
-
-<div align="center">
-
-<a href="https://github.com/simoouahbiGHALINOA">
-  <img src="public/assets/github-contribution-stats.svg" width="760" alt="Daily GitHub contribution activity for simoouahbiGHALINOA" />
-</a>
-
-</div>
-The chart is generated from GitHub's contribution calendar and refreshed daily.
 
 ---
 
