@@ -91,6 +91,13 @@ This describes the integrations represented by the checked-in configuration. It 
 | `scripts/generate-language-metrics.mjs` | Regenerates the language-metrics asset used by the site. |
 | `wrangler.jsonc`, `wrangler.reddit.jsonc` | Wrangler configuration for the site's Worker integration and Reddit Worker. |
 
+## Starter-language coverage
+
+The examples in `starters/` cover Rust, Go, Python, TypeScript, JavaScript, SQL, CSS, and HTML. The table is generated from source-file byte counts under `src/`, `starters/`, and `api/`; it describes this repository snapshot, not feature completeness or project maturity.
+
+<!-- language-metrics:start -->
+<!-- language-metrics:end -->
+
 ## Technology
 
 - **Frontend:** React 18, TypeScript, Vite 6, Three.js, React Three Fiber, and Sass.
