@@ -60,11 +60,13 @@ flowchart LR
 ```
 
 The repository should be developed and reviewed against explicit contracts and verifiable behavior. Where integrations exist, they should remain documented, observable, and independently testable.
+
 ---
 
 ## Repository Structure
 
 Project-specific paths vary. The repository root and its project documentation are the authoritative guides to the current source, tests, configuration, scripts, and supporting assets.
+
 ---
 
 ## Getting Started
@@ -77,6 +79,7 @@ cd eco-accelerator-observability
 ```
 
 Review the project configuration and documentation for the required runtime, dependencies, and validation commands.
+
 ---
 
 ## Development
