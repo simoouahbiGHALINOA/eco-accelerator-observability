@@ -122,10 +122,6 @@ const endMarker = '<!-- language-metrics:end -->';
 const start = readme.indexOf(startMarker);
 const contentStart = start + startMarker.length;
 const end = readme.indexOf(endMarker, contentStart);
-if (start < 0 || end < 0) {
-  throw new Error('README language-metrics markers are missing.');
-}
-
 const generatedTable = `${startMarker}\n${table.join('\n')}\n${endMarker}`;
 let updatedReadme;
 if (start < 0 && end < 0) {
