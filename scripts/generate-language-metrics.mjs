@@ -127,7 +127,15 @@ if (start < 0 || end < 0) {
 }
 
 const generatedTable = `${startMarker}\n${table.join('\n')}\n${endMarker}`;
-const updatedReadme = `${readme.slice(0, start)}${generatedTable}${readme.slice(end + endMarker.length)}`;
+let updatedReadme;
+if (start < 0 && end < 0) {
+  updatedReadme = `${readme.trimEnd()}\n\n${generatedTable}\n`;
+} else if (start < 0 || end < 0 || end < contentStart) {
+  throw new Error('README language-metrics markers are missing.');
+} else {
+  updatedReadme = `${readme.slice(0, start)}${generatedTable}${readme.slice(end + endMarker.length)}`;
+}
+
 if (updatedReadme !== readme) await writeFile(readmePath, updatedReadme, 'utf8');
 
 console.log(`Generated source-language metrics for ${languages.length} languages at ${path.relative(projectRoot, outputPath)}.`);
