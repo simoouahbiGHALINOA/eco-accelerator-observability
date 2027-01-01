@@ -59,7 +59,7 @@ function EcoHeader({
         <button className="icon-button toggle-button" type="button" onClick={onToggleLeft} aria-label="Toggle navigation" aria-expanded={leftOpen} title="Toggle navigation (Ctrl+B)">
           {leftOpen ? <PanelLeftClose size={19} /> : <PanelLeftOpen size={19} />}
         </button>
-        <a className="header-link github-link repositories-link" href={sitePath('/')} target="_blank" rel="noreferrer" aria-label="View repositories for simoouahbiGHALINOA"><ThemeModeIcon className="header-logo-icon" /><span className="repository-label">simoouahbiGHALINOA</span></a>
+        <a className="header-link github-link repositories-link" href={sitePath('/')} aria-label="Go to site homepage"><ThemeModeIcon className="header-logo-icon" /><span className="repository-label">simoouahbiGHALINOA</span></a>
         <nav className="header-nav" aria-label="Main navigation">
           <a href={sitePath('/about.html')}>About</a>
           <a href={sitePath('/timeline.html')}>Timeline</a>
