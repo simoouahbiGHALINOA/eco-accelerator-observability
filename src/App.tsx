@@ -36,8 +36,8 @@ const SOURCE_URL = 'https://github.com/simoouahbiGHALINOA/eco-accelerator-observ
 function ThemeModeIcon({ className = '' }: { className?: string }) {
   return (
     <>
-      <img className={`brand-mode-icon brand-logo-dark ${className}`} src={sitePath('/icons/LOGOO-outline-avatar-white.png')} alt="" aria-hidden="true" />
-      <img className={`brand-mode-icon brand-logo-light ${className}`} src={sitePath('/icons/LOGOO-outline-avatar-black.png')} alt="" aria-hidden="true" />
+      <img className={`brand-mode-icon brand-logo-dark ${className}`} src="https://raw.githubusercontent.com/simoouahbiGHALINOA/HYPERSCALE-ecosystem/main/apps/ecosystem/public/icons/LOGOO-outline-avatar-amber.png" alt="" aria-hidden="true" />
+      <img className={`brand-mode-icon brand-logo-light ${className}`} src="https://raw.githubusercontent.com/simoouahbiGHALINOA/HYPERSCALE-ecosystem/main/apps/ecosystem/public/icons/LOGOO-outline-avatar-amber.png" alt="" aria-hidden="true" />
     </>
   );
 }
